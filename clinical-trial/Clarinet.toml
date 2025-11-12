@@ -1,0 +1,11 @@
+[project]
+name = "clinical-trial"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.participants]
+path = "contracts/participants.clar"
+depends_on = []
